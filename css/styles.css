@@ -1,0 +1,689 @@
+/* ==================================================
+   1. VARIABLES Y CONFIGURACIÓN GENERAL
+   ================================================== */
+
+:root {
+    --texto-principal: #14213D;
+    --texto-secundario: #5B6470;
+    --fondos: #FAF6EF;
+    --botones-principales: #1E7A4F;
+    --botones-secundarios: #F39A2B;
+    --enlaces: #1E7A4F;
+    --elementos-decorativos: #F39A2B;
+
+    --fuente-titulos: "Montserrat", Arial, sans-serif;
+    --fuente-textos: "Open Sans", Arial, sans-serif;
+
+    --espaciado-pequeño: 0.5rem;
+    --espaciado-mediano: 1rem;
+    --espaciado-grande: 2rem;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-textos);
+    color: var(--texto-secundario);
+    background-color: var(--fondos);
+    margin: 0px;
+}
+
+main {
+    margin: auto;
+}
+
+
+/* ==================================================
+   2. TÍTULOS Y ENLACES
+   ================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+caption {
+    font-family: var(--fuente-titulos);
+    color: var(--texto-principal);
+    margin-left: var(--espaciado-mediano);
+}
+
+p {
+    margin-left: var(--espaciado-pequeño);
+}
+
+a {
+    color: var(--texto-principal);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:focus,
+input:focus,
+textarea:focus,
+select:focus,
+button:focus {
+    outline: solid 2px var(--enlaces);
+    border-radius: 3px;
+}
+
+
+/* ==================================================
+   3. ENCABEZADO Y MENÚ
+   ================================================== */
+
+.menu {
+    margin: 0px;
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--texto-principal);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu h1 {
+    color: var(--fondos);
+    margin: var(--espaciado-pequeño) 0px 0px 0px;
+}
+
+.lista-menu {
+    display: flex;
+    gap: var(--espaciado-pequeño);
+    padding-left: initial;
+    flex-wrap: wrap
+}
+
+.lista-menu li {
+    list-style-type: none;
+}
+
+.lista-menu a {
+    color: var(--fondos);
+}
+
+.lista-menu .activo {
+    color: var(--enlaces);
+    font-weight: 700;
+}
+
+.lista-menu a:hover {
+    color: var(--enlaces);
+    font-weight: 800;
+}
+
+.lista-menu a:focus {
+    outline: 2px solid var(--enlaces);
+    outline-offset: 1px;
+    border-radius: 3px;
+}
+
+
+
+/* ==================================================
+   SECCIONES INICIO 
+   ================================================== */
+
+.nav-seccion {
+    background-color: var(--texto-principal);
+    max-width: 90%;
+    margin: auto;
+    margin-top: var(--espaciado-pequeño);
+    padding: var(--espaciado-mediano);
+    border-radius: 17px;
+}
+
+.seccion {
+    display: flex;
+    gap: var(--espaciado-mediano);
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding-left: 0px;
+}
+
+.seccion li {
+    list-style: none;
+}
+
+.seccion a {
+    font-size: large;
+    font-weight: bolder;
+    color: var(--fondos);
+}
+
+.seccion a:hover {
+    color: var(--botones-secundarios);
+}
+
+/* ==================================================
+   PORTADA 
+   ================================================== */
+   
+.contenedor-portada figure {
+    margin: 0px;
+}
+
+.contenedor-portada img {
+    width: 100%;
+}
+
+.descripcion-portada {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.descripcion-portada p {
+    text-align: center;
+}
+
+/* ==================================================
+   4. BOTONES DE RESERVA
+   ================================================== */
+
+.reserva {
+    display: inline-block;
+    padding: var(--espaciado-mediano);
+    background-color: var(--botones-principales);
+    color: var(--fondos);
+    border-radius: 17px;
+    
+}
+
+.reserva:hover {
+    background-color: var(--botones-secundarios);
+}
+
+.reserva:focus {
+    color: var(--texto-principal);
+    outline: solid 2px var(--texto-principal);
+    border-radius: 17px;
+}    
+
+/* ==================================================
+   5. TARJETAS DE SERVICIOS
+   ================================================== */
+
+.tarjeta {
+    padding: var(--espaciado-pequeño);
+    margin: var(--espaciado-grande) var(--espaciado-pequeño);
+    border-radius: 15px;
+    background-color: var(--texto-principal);
+    color: var(--fondos);
+    box-shadow: 0 0 10px var(--texto-principal);
+}
+
+.tarjeta figure {
+    margin: 0px;
+}
+
+.tarjeta img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.tarjeta h3 {
+    margin: auto;
+    text-align: center;
+    color: #FFFFFF;
+    padding: var(--espaciado-mediano) 0px;
+}
+
+.tarjeta p {
+    margin: var(--espaciado-pequeño) auto;
+}
+
+.tarjeta:hover {
+    box-shadow: none;
+}
+
+.tarjeta-nuevo {
+    position: relative;
+}
+
+.tarjeta-nuevo span {
+    position: absolute;
+    padding: 0.9rem;
+    right: var(--espaciado-mediano);
+    top: var(--espaciado-mediano);
+    background-color: var(--botones-secundarios);
+    font-weight: 900;
+    border-radius: 15px;
+}
+
+
+/* ==================================================
+   NUESTRA FLOTA
+   ================================================== */
+
+.nuestra-flota figure {
+    margin: 0;
+}
+
+.nuestra-flota img {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+.tarjeta-flota {
+    display: flex;
+    flex-direction: column;
+}
+
+.flota-descripcion {
+    display: flex;
+    flex-direction: column;
+}
+
+.flota-precio {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin: var(--espaciado-mediano);
+}
+
+.flota-precio p {
+    background-color: var(--fondos);
+    color: var(--texto-principal);
+    padding: var(--espaciado-mediano) 4.3rem;
+    margin: auto var(--espaciado-pequeño) auto 0px;
+    border-radius: 15px;
+    box-shadow: 0 0 3px var(--fondos);
+    font-weight: 900;
+}
+
+.flota-precio a {
+    color: var(--botones-secundarios);
+    font-size: larger;
+    font-weight: bolder;
+}
+
+/* ==================================================
+   NUEVAS RUTAS
+   ================================================== */
+
+.rutas-contenedor figure {
+    margin: 0;
+}
+
+.rutas-contenedor img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.rutas-contenedor h3 {
+    color: var(--texto-principal);
+}
+
+.rutas-contenedor p {
+    color: var(--texto-secundario);
+    font-weight: 600;
+}
+
+.rutas-tarjeta {
+    background-color: #f5f5f5;
+}
+
+
+
+/* ==================================================
+   BENEFICIOS
+   ================================================== */
+.lista-beneficios{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: var(--texto-principal);
+    padding: var(--espaciado-grande);
+    color: var(--fondos);
+    font-weight: bolder;
+}
+
+.lista-beneficios li {
+    list-style-type: none;
+}
+
+/* ==================================================
+   ENCUENTRANOS O CONTACTANOS
+   ================================================== */
+
+.contenedor-encuentranos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contenedor-encuentranos figure{
+    margin-top: 0px;
+}
+
+.encuentranos-enlasces {
+    display: flex;
+    gap: var(--espaciado-grande);
+}
+
+/* ==================================================
+   6. TABLAS Y ETIQUETA NUEVO
+   ================================================== */
+
+table {
+    width: 95%;
+    border-collapse: collapse;
+    margin: var(--espaciado-mediano) var(--espaciado-pequeño) var(--espaciado-pequeño) var(--espaciado-pequeño);
+}
+
+table caption {
+    font-weight: bold;
+    margin-bottom: var(--espaciado-pequeño);
+}
+
+.tabla p {
+    margin-top: 0px;
+}
+
+th,
+td {
+    border: 1px solid var(--texto-secundario);
+    padding: 0.3rem 0.1rem 0.1rem 0.1rem;
+    text-align: left;
+}
+
+th {
+    background-color: var(--texto-principal);
+    color: var(--fondos);
+}
+
+aside div {
+    background-color: var(--texto-principal);
+    padding: var(--espaciado-pequeño) 0px;
+}
+
+aside p{
+    color: var(--fondos);
+    font-weight: 700;
+    margin: 0px 0px 0px var(--espaciado-pequeño);
+}
+
+aside ul {
+    margin-top: var(--espaciado-pequeño);
+}
+
+aside li {
+    list-style: none;
+    font-weight: 700;
+}
+
+
+.reserva-contenedor {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+/* ==================================================
+    7. FORMULARIO
+   ================================================== */
+
+.escribenos-contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--texto-principal);
+    padding: var(--espaciado-pequeño) 0px;
+}
+
+.escribenos-contenedor a {
+    color: var(--fondos);
+}
+
+.escribenos-contenedor a:hover {
+    color: var(--elementos-decorativos);
+}
+
+.horarios li {
+    list-style: none;
+    font-weight: 600;
+    margin-bottom: var(--espaciado-pequeño);
+}
+
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: var(--espaciado-pequeño);
+    margin: var(--espaciado-pequeño) 0px;
+}
+
+label {
+    margin: var(--espaciado-pequeño) 0px 0px var(--espaciado-pequeño);
+}
+
+form {
+    max-width: 100vw;
+    padding: var(--espaciado-mediano);
+    box-shadow: 0 0 8px var(--texto-secundario);
+    border-radius: 15px;
+    margin: 0px var(--espaciado-pequeño);
+}
+
+form h2{
+    margin-top: 0px;
+}
+
+.input-forma label{
+    margin: var(--espaciado-pequeño) 0px 0px 0px;
+}
+
+.seccion-tusdatos {
+    display: flex;
+    flex-direction: column;
+}
+
+.subseccion-tusdatos {
+    display: flex;
+    gap: var(--espaciado-pequeño);
+    flex-wrap: wrap;
+}
+
+.subseccion-tusdatos div{
+    flex: 1;
+}
+
+form button {
+    padding: 16px 32px;
+    margin-top: var(--espaciado-pequeño);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--fondos);
+    background-color: var(--texto-principal);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.seccion-formulario {
+    padding-top: var(--espaciado-mediano);
+    margin-bottom: var(--espaciado-mediano);
+    border-radius: 10px;
+}
+
+legend {
+    background-color: var(--texto-principal);
+    color: var(--fondos);
+    padding: 0.2rem var(--espaciado-pequeño);
+    margin: 0.2rem;
+    border-radius: 3px;
+}
+
+#planes-contenedor {
+    padding-top: var(--espaciado-pequeño);
+    margin: var(--espaciado-pequeño) 0px;
+    border-radius: 8px;
+}
+
+#planes-contenedor input {
+    width: inherit;
+}
+
+#planes-contenedor legend {
+    background-color: var(--texto-secundario);
+}
+
+form #confirm {
+    width: inherit;
+}
+
+
+/* ==================================================
+   8. BOTÓN FLOTANTE DE WHATSAPP
+   ================================================== */
+
+.whatsapp {
+    position: fixed;
+    bottom: var(--espaciado-mediano);
+    right: var(--espaciado-pequeño);
+}
+
+.whatsapp a {
+    color: var(--fondos);
+}
+
+.whatsapp img {
+    width: 4rem;
+}
+
+/* ==================================================
+   9. BOTÓN FLOTANTE DE WHATSAPP
+   ================================================== */
+
+footer {
+    background-color: #14213D;
+    margin-top: var(--espaciado-mediano);
+    padding: 0px var(--espaciado-grande);
+    color: #FAF6EF;
+    display: flex;
+    justify-content: space-around;
+    min-height: 7rem;
+    align-items: center;
+}
+
+footer p {
+    font-weight: bolder;
+}
+
+/* =========================================
+   TABLETAS: desde 768px
+========================================= */
+
+@media (min-width: 768px) {
+
+    main {
+    max-width: 75rem;
+    }
+
+    /* MENÚ */
+    .menu {
+        flex-direction: row;
+        padding: var(--espaciado-pequeño) var(--espaciado-grande);
+    }
+
+    .lista-menu {
+        gap: var(--espaciado-mediano);
+    }
+
+    /* PORTADA */
+    .contenedor-portada {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: var(--espaciado-mediano);
+    }
+
+    /* SERVICIOS */
+    .tarjeta-contenedor {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(23rem, 1fr));  
+        gap: var(--espaciado-pequeño);
+    }
+
+    .tarjeta {
+        margin: var(--espaciado-pequeño) var(--espaciado-pequeño);
+    }
+
+    /* NUESTRA FLOTA */
+    .nuestra-flota {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(23rem, 1fr));       
+        gap: var(--espaciado-pequeño);
+    }
+
+    /* RUTAS */
+    .rutas-contenedor {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(23rem, 1fr));      
+        gap: var(--espaciado-mediano);
+    }
+
+    /* FORMULARIO */
+    form {
+        max-width: 750px;
+        margin: auto;
+    }
+}
+
+/* =========================================
+   ESCRITORIO: desde 1200px
+========================================= */
+
+@media (min-width: 1200px) {
+
+    main {
+    max-width: 75rem;
+    }
+
+    /* PORTADA */
+    .contenedor-portada {
+        grid-template-columns: 2fr 1fr;
+        gap: var(--espaciado-grande);
+    }
+
+    /* SERVICIOS */
+    .tarjeta-contenedor {
+        display: flex;
+    }
+
+    .tarjeta {
+        flex: 1;
+    }
+
+    /* NUESTRA FLOTA */
+    .nuestra-flota {
+        grid-template-columns: repeat(auto-fill, minmax(23rem, 1fr)); 
+    }
+
+    /* RUTAS */
+    .rutas-contenedor {
+        display: flex;
+    }
+
+    /* FORMULARIO */
+    form {
+        max-width: 900px;
+    }
+}

@@ -1,0 +1,547 @@
+URL completa: http://127.0.0.1:5500/index.html
+Protocolo: http://
+Host: 127.0.0.1:
+Puerto: 5500
+La ruta: index.html
+Metodo: GET
+Codigo de estado: 304
+
+Al intertar buscar la URL http://127.0.0.1:5500/promociones.html
+El servidor responde el codigo de estado 404, esto significa que el servidor
+no encontro el recurso pedido ya que /promociones.html no existe.
+
+Rol de HTML: Crear la estructura y el contenido de la pagina web Rueda Libre
+Ejemplo: Los titulos, los parrafos, enlaces y botones.
+
+Rol de CSS: Dar el diseño y estilo a la pagina web Rueda Libre.
+Ejemplo: El color, la tipografia y posición en la pantalla.
+
+Rol de JS: Dar la funcionamiento o dinamismo a la pagina web Rueda Libre.
+Ejemplo: Acciones, Transferencia de datos, etc...
+
+DOCUMENTACIÓN DE RUTAS:
+index to index: http://127.0.0.1:5500/index.html
+index to tarifas: http://127.0.0.1:5500/paginas/tarifas.html
+index to reservas: http://127.0.0.1:5500/paginas/reservas.html
+
+tarifas to index: http://127.0.0.1:5500/index.html
+tarifas to tarifas: http://127.0.0.1:5500/paginas/tarifas.html
+tarifas to reservas: http://127.0.0.1:5500/paginas/reservas.html
+
+reservas to index: http://127.0.0.1:5500/index.html
+reservas to tarifas: http://127.0.0.1:5500/paginas/tarifas.html
+reservas to reservas: http://127.0.0.1:5500/paginas/reservas.html
+
+V 0.2
+
+ESQUEMA PAGINA 1 (INDEX):
+
++-- <body>
+    |
+    +-- <header> (Encabezado principal)
+    |   |-- <h1> Rueda Libre
+    |   |-- <nav> (Navegación externa del sitio)
+    |   |   +-- <ul>
+    |   |       |-- <li> Inicio
+    |   |       |-- <li> Tarifas y rutas
+    |   |       +-- <li> Reservas
+    |       +-- <p> Párrafo de bienvenida + enlace a ubicación
+    |   
+    |
+    +-- <main> (Contenido principal)
+
+    |   |-- <img> [Imagen de portada]
+        |-- <a> [Botón: Reserva ahora]
+    |   +-- <nav> (Navegación interna / Anclas)
+    |       +-- <ul>
+    |           |-- <li> ¿Quiénes somos?
+    |           |-- <li> Nuestros servicios
+    |           |-- <li> ¿Cómo alquilar?
+    |           +-- <li> Encuéntranos
+    |   |-- <section id="quienes-somos">
+    |   |   |-- <h2> ¿Quiénes somos?
+    |   |   +-- <p> Texto descriptivo y servicios
+    |   |
+    |   |-- <section id="servicios">
+    |   |   |-- <h2> Nuestros servicios
+    |   |   |-- <article> Alquiler de bicicletas
+    |   |   |   |-- <h3> Alquiler de bicicletas
+    |   |   |   +-- <p> Descripción y accesorios
+    |   |   |-- <article> Recorridos guiados
+    |   |   |   |-- <h3> Recorridos guiados
+    |   |   |   +-- <p> Descripción con enlace a tarifas
+    |   |   +-- <article> Taller básico
+    |   |       |-- <h3> Taller básico
+    |   |       +-- <p> Mantenimiento preventivo
+    |   |
+    |   |-- <section id="como-alquilar">
+    |   |   |-- <h2> Pasos para alquilar
+    |   |   |-- <figure>
+    |   |   |   +-- <img> [Bicicleta]
+    |   |   +-- <ol> Lista ordenada de pasos
+    |   |       |-- <li> Elige tu bicicleta + <p>
+    |   |       |-- <li> Presenta tus datos + <p>
+    |   |       |-- <li> Realiza el pago + <p>
+    |   |       +-- <li> Recibe tu equipo + <p>
+    |   |
+    |   |-- <section id="beneficios">
+    |   |   |-- <h2> Beneficios del servicio
+    |   |   +-- <ul> Ventajas
+    |   |       |-- <li> Movilidad sostenible
+    |   |       |-- <li> Explora la ciudad con libertad
+    |   |       +-- <li> Seguridad y comodidad
+    |   |
+    |   +-- <section id="encuentranos">
+    |       |-- <h2> Encuéntranos o contáctanos
+    |       |-- <figure>
+    |       |   +-- <img> [Imagen de ruta / mapa]
+    |       |-- <p> <a> Enlace a Google Maps
+    |       +-- <p> <a> Enlace de correo electrónico
+    |
+    +-- <footer> (Pie de página)
+        +-- <address>
+            |-- <p> Rueda Libre
+            |-- <p> hola@ruedalibre.example
+            +-- <p> <time> 2026 </time>
+
+ESQUEMA PAGINA 2 (TARIFAS):
+
++-- <body>
+    |
+    +-- <header> (Encabezado principal)
+    |   |-- <img> [Imagen de portada]
+    |   |-- <nav> (Navegación principal del sitio)
+    |   |   +-- <ul>
+    |   |       |-- <li> Inicio (../index.html)
+    |   |       |-- <li> Tarifas y rutas (tarifas.html)
+    |   |       +-- <li> Reservas (reservas.html)
+    |   |-- <h1> Tarifas Rueda Libre
+    |
+    +-- <main> (Contenido principal)
+    |   |-- <section id="alquiler">
+    |   |   |-- <h2> Alquiler de bicicletas
+    |   |   |-- <table>
+    |   |   |   |-- <caption> Precios de alquiler de bicicletas
+    |   |   |   |-- <thead> Encabezados (Tipo, 1h, 4h, Día completo)
+    |   |   |   +-- <tbody> Filas de datos (Urbana, Montaña, Eléctrica)
+    |   |   +-- <p> <em> Nota aclaratoria (Incluye casco y candado)
+    |   |
+    |   |-- <section id="precios-recorridos">
+    |   |   |-- <h2> Recorridos guiados
+    |   |   |-- <table>
+    |   |   |   |-- <caption> Precios de nuestros recorridos
+    |   |   |   |-- <thead> Encabezados (Recorrido, Distancia, Duración, Nivel, Precio)
+    |   |   |   +-- <tbody> Filas de datos (Río y Parques, Sabores de Barrio, Reto Las Palmas)
+    |   |   +-- <p> <em> Horarios y recomendaciones de qué llevar
+    |   |
+    |   +-- <section id="cta-reserva">
+    |       +-- <a> [Botón: RESERVA AHORA]
+    |
+    +-- <footer> (Pie de página)
+        +-- <address>
+            |-- <p> Rueda Libre
+            |-- <p> hola@ruedalibre.example
+            +-- <p> <time> 2026 </time>
+
+ESQUEMA PAGINA 3 (RESERVAS):
+
++-- <body>
+    |
+    +-- <header> (Encabezado general: Nombre del negocio + Navegación principal)
+    |   |-- <h1> Rueda Libre (Nombre del negocio)
+    |   +-- <nav> (Navegación principal)
+    |       +-- <ul>
+    |           |-- <li> Inicio (../index.html)
+    |           |-- <li> Tarifas y rutas (tarifas.html)
+    |           +-- <li> Reservas (reservas.html)
+    |
+    +-- <main> (Contenido principal propio de la página)
+    |   |-- <section id="contacto-reserva">
+    |   |   +-- <p> <a> [Escríbenos / mailto]
+    |   |
+    |   +-- <section id="horarios">
+    |       |-- <h2> Horarios de atención
+    |       +-- <ul> Lista de días y horas
+    |           |-- <li> Lunes 7:00 a.m. a 7:00 p.m.
+    |           |-- <li> Martes 7:00 a.m. a 7:00 p.m.
+    |           |-- <li> Miércoles 7:00 a.m. a 7:00 p.m.
+    |           |-- <li> Jueves 7:00 a.m. a 7:00 p.m.
+    |           |-- <li> Viernes 7:00 a.m. a 7:00 p.m.
+    |           |-- <li> Sábados 6:00 a. m. a 2:00 p. m.
+    |           |-- <li> Domingos 6:00 a. m. a 2:00 p. m.
+    |           +-- <li> Festivos 6:00 a. m. a 2:00 p. m.
+    |
+    +-- <footer> (Pie de página general)
+        +-- <address>
+            |-- <p> Rueda Libre
+            |-- <p> hola@ruedalibre.example
+            +-- <p> <time> 2026 </time>
+
+
+DATOS DE PRUEBA, MINIRETO 7------------------------------------------------------------------------
+
+|
++-- 1. Campo: name
+|   |
+|   +-- Dato de prueba: "Lu"
+|   +-- Resultado esperado:
+|   |   Advertencia solicitando 3 caracteres o más.
+|   |
+|   +-- Resultado obtenido:
+|       "Alarga el texto a 3 o más caracteres
+|        (actualmente, usas 2)"
+|
++-- 2. Campo: identity
+|   |
+|   +-- Dato de prueba: "Lucas"
+|   +-- Resultado esperado:
+|   |   Advertencia solicitando únicamente
+|   |   dígitos del 0 al 9.
+|   |
+|   +-- Resultado obtenido:
+|       "Haz coincidir el formato solicitado
+|        (Mínimo 6 dígitos, máximo 10.
+|        Solo números, del 0 al 9)"
+|
++-- 3. Campo: identity
+|   |
+|   +-- Dato de prueba: "54321"
+|   +-- Resultado esperado:
+|   |   Advertencia solicitando entre
+|   |   6 y 10 dígitos.
+|   |
+|   +-- Resultado obtenido:
+|       "(Mínimo 6 dígitos, máximo 10.
+|        Solo números, del 0 al 9)"
+|
++-- 4. Campo: email
+|   |
+|   +-- Dato de prueba: "santiagogmail.com"
+|   +-- Resultado esperado:
+|   |   Advertencia solicitando el formato
+|   |   correcto, incluyendo el signo @.
+|   |
+|   +-- Resultado obtenido:
+|       "Incluye un signo '@' en la dirección
+|        de correo electrónico. La dirección
+|        no incluye el signo '@'"
+|
++-- 5. Campo: phone
+|   |
+|   +-- Dato de prueba: "0123456789"
+|   +-- Resultado esperado:
+|   |   Advertencia solicitando que el número
+|   |   comience por 3.
+|   |
+|   +-- Resultado obtenido:
+|       "Haz coincidir el formato solicitado.
+|        (El número debe iniciar por 3
+|        y tener 10 dígitos)"
+|
++-- 6. Campo: phone
+|   |
+|   +-- Dato de prueba: "300123"
+|   +-- Resultado esperado:
+|   |   Advertencia solicitando 10 dígitos.
+|   |
+|   +-- Resultado obtenido:
+|       "Haz coincidir el formato solicitado.
+|        (El número debe iniciar por 3
+|        y tener 10 dígitos)"
+|
++-- 7. Campo: date-reservation
+|   |
+|   +-- Dato de prueba: "26-10-2026"
+|   +-- Resultado esperado:
+|   |   Advertencia solicitando una fecha
+|   |   igual o posterior al 01/11/2026.
+|   |
+|   +-- Resultado obtenido:
+|       "El valor debe ser igual o posterior
+|        a 01/11/2026"
+|
++-- 8. Campo: date-reservation
+    |
+    +-- Dato de prueba: "05-01-2027"
+    +-- Resultado esperado:
+    |   Advertencia solicitando una fecha
+    |   igual o anterior al 31/12/2026.
+    |
+    +-- Resultado obtenido:
+        "El valor debe ser igual o anterior
+         a 31/12/2026"
+
+AUDITORIA MINIRETO 8 SEMANA1-----------------------------------------------------------------------------------------------------------
+
+Pirmer hallazgo: Etiquetas img sin un correcto alt.
+    Corrección: Se modifica el alt de las etiquetas img importantes y se deja alt vacio para las img no importantes.
+Segundo hallazgo: Incorrecta jerarquia de encabezados pasando de h1 a h3 directamente.
+    Corrección: Jerearquia de encabezados h1 -> h2 -> h3.
+
+Minireto 8: Contraste y mapa de uso del color
+1. Clasificación de las combinaciones de color
+
+Según los criterios de accesibilidad WCAG nivel AA, las combinaciones se clasifican de la siguiente manera:
+
+    Blanco (#FFFFFF) sobre Verde Ruta (#1E7A4F): ratio de 5.31:1. Apta para texto normal y grande.
+    Blanco (#FFFFFF) sobre Naranja Pedal (#F39A2B): ratio de 2.22:1. No apta para texto normal ni grande.
+    Azul Noche (#14213D) sobre Naranja Pedal (#F39A2B): ratio de 7.20:1. Apta para texto normal y grande.
+    Azul Noche (#14213D) sobre Crema (#FAF6EF): ratio de 14.83:1. Apta para texto normal y grande.
+    Gris Asfalto (#5B6470) sobre Crema (#FAF6EF): ratio de 5.57:1. Apta para texto normal y grande.
+    Verde Ruta (#1E7A4F) sobre Crema (#FAF6EF): ratio de 4.93:1. Apta para texto normal y grande.
+    Naranja Pedal (#F39A2B) sobre Crema (#FAF6EF): ratio de 2.06:1. No apta para texto normal ni grande.
+    Blanco (#FFFFFF) sobre Azul Noche (#14213D): ratio de 15.97:1. Apta para texto normal y grande.
+
+Conclusión: seis combinaciones son aptas para texto normal y grande, y dos no son aptas para texto de ningún tamaño según el nivel AA.
+2. Mapa de uso del color
+
+    Texto principal: utilizaré Azul Noche (#14213D) sobre el fondo Crema (#FAF6EF), porque ofrece un contraste de 14.83:1 y
+    facilita la lectura.
+    Texto secundario: utilizaré Gris Asfalto (#5B6470) sobre Crema (#FAF6EF), con un contraste de 5.57:1.
+    Fondos: utilizaré Crema (#FAF6EF) como fondo general de la página, porque es un color suave que permite combinarse con textos
+    oscuros y mantener una buena legibilidad.
+    Botones principales: utilizaré Verde Ruta (#1E7A4F) con texto blanco (#FFFFFF), ya que su contraste es de 5.31:1 y cumple los
+    requisitos para texto normal.
+    Botones secundarios: utilizaré Naranja Pedal (#F39A2B) con texto Azul Noche (#14213D), porque su contraste de 7.20:1 garantiza
+    una buena legibilidad.
+    Enlaces: utilizaré Verde Ruta (#1E7A4F) sobre el fondo Crema (#FAF6EF), con un contraste de 4.93:1. Además, los enlaces tendrán
+    un subrayado para que puedan identificarse sin depender únicamente del color.
+    Destacados: utilizaré Naranja Pedal (#F39A2B) en elementos decorativos, etiquetas y detalles visuales. Evitaré utilizarlo como 
+    texto sobre Crema o con texto blanco, ya que esas combinaciones no alcanzan el contraste mínimo requerido.
+
+3. Reflexión final
+
+La comprobación del contraste me permitió identificar qué combinaciones de colores son accesibles y cuáles debo evitar.
+Aprendí que no basta con elegir colores que se vean bien juntos, sino que también deben facilitar la lectura y la navegación.
+
+Por eso, utilizaré Azul Noche y Gris Asfalto para los textos, Crema para los fondos, Verde Ruta para los botones principales y 
+los enlaces, y Naranja Pedal para los botones secundarios y los elementos destacados. De esta manera, mantendré una identidad 
+visual coherente y mejoraré la accesibilidad de Minireto 8.
+
+GITHUB PAGE: https://santiagoarboleda19.github.io/rueda-libre/
+
+HERENCIA MINIRETO9 SEMANA1----------------------------------------------------------------------------------------------------------------
+
+Las variables heredadas son las siguientes:
+    font-family: var(--fuente-textos);
+    color: var(--texto-secundario);
+La variable que no se hereda es la siguiente:
+    background-color: var(--fondos);
+
+
+ESPECIFICIDAD MINIRETO10 SEMANA1---------------------------------------------------------------------------------------------------------
+
+Usa DevTools para descubrir por qué la clase no se aplica. Registra en la bitácora la especificidad de cada selector y la causa del 
+problema.
+
+(1,0,1)
+#menu a {
+    color: var(--texto-secundario); 
+}
+
+(0,1,0)
+.activo {
+    color: var(--enlaces);
+    font-weight: 600; 
+}
+
+El problema esta en que el primer selector tiene mayor especificidad que el segundo selector por lo tanto se aplica el color
+para textos en lugar que el color para los enlaces. En mi codigo espicificamente se elimina el primer selector ya que el color para
+textos ya se hereda desde el cuerpo (body).
+
+MEDIDAD MINITERO 11 SEMANA1-------------------------------------------------------------------------------------------------
+
+Mide en DevTools (Computed) el ancho total de una tarjeta antes y después de cambiar box-sizing y registra ambos
+valores en la bitácora. Haz commit y push.
+
+Tarjeta : input#date-reservation 
+
+Antes: 1114.23 x 20.9833
+
+Despues: 1108 x 20.9833
+
+MINIRETO 1 SEMANA 2 ----------------------------------------------------------------------------------------
+
+Se redujo progresivamente el ancho de la ventana del navegador para comprobar la adaptación del encabezado y el pie de página.
+
+Encabezado: El nombre del negocio permanece en un extremo y el menú en el otro. Cuando disminuye el espacio, los enlaces pasan automáticamente a otra línea.
+
+Pie de página: Los tres bloques (marca, contacto y horario) permanecen organizados en fila mientras hay espacio suficiente. Al reducir la ventana, pueden reorganizarse según el espacio disponible.
+
+Conclusión: Flexbox permite adaptar la distribución de los elementos a diferentes tamaños de pantalla, mejorando el diseño responsive.
+
+
+MINIRETO 2 SEMANA 2 ------------------------------------------------------------------
+
+Con 1280px: 3 columnas.
+Con 1280px: 2 columnas.
+Con 1280px: 3 columnas.
+
+MINIRETO 3 SEMANA 2 ----------------------------------------------------------------------------
+
+Uso de Flexbox y Grid
+
+1. Portada – Grid
+
+Se utilizó CSS Grid mediante grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)). Se eligió porque permite distribuir la imagen y la descripción en columnas, adaptándose al espacio disponible. Cuando no hay suficiente espacio horizontal, los elementos pasan automáticamente a otra fila.
+
+2. Galería de bicicletas – Grid
+
+Se utilizó CSS Grid mediante grid-template-columns: repeat(auto-fill, minmax(23rem, 1fr)). Se eligió porque permite organizar las tarjetas de bicicletas en varias columnas y filas, manteniendo una distribución uniforme y adaptable al tamaño de la pantalla.
+
+3. Reservas – Sin Flexbox ni Grid en el contenedor principal
+
+El formulario se organizó utilizando el flujo normal de los elementos HTML. Se utilizaron etiquetas fieldset para separar y agrupar los datos personales, la información de la reserva y la confirmación. Esto permite mantener una estructura clara y ordenada.
+
+4. Fila del formulario – Flexbox
+
+Se utilizó Flexbox mediante display: flex, gap y flex-wrap: wrap en .subseccion-tusdatos. Se eligió porque permite ubicar los campos del formulario horizontalmente, distribuir el espacio entre ellos y hacer que pasen a otra línea cuando no hay suficiente espacio.
+
+5. Encabezado – Flexbox
+
+Se utilizó Flexbox mediante display: flex, align-items: center y justify-content: space-between en .menu. Se eligió porque permite distribuir el nombre de la página y el menú de navegación en una misma fila, manteniendo una separación adecuada. También se utilizó flex-wrap: wrap para facilitar la adaptación a pantallas pequeñas.
+
+6. Pie de página – Flexbox
+
+Se utilizó Flexbox mediante display: flex, justify-content: space-around y align-items: center. Se eligió porque permite distribuir horizontalmente el nombre del proyecto, el correo electrónico y el año, manteniendo una alineación vertical y una separación uniforme.
+
+MINIRETO con Bootstrap SEMANA2 -------------------------------------------------------------------------------}
+Las líneas no bajaron mucho. Ocho líneas de CSS frente a ocho clases distintas. La ventaja de Bootstrap aquí no es escribir menos, sino no tener que escribir ni mantener CSS.
+Los resultados no son iguales.
+El auto-fill con minmax(23rem, 1fr) decide solo cuántas columnas caben, y como main mide máximo 75rem, nunca pasa de 3.
+Bootstrap fija 1, 2, 3 y 4 columnas en puntos de corte concretos, y llega a 4 en xl.
+Los espacios también cambian: tú usabas 0.5rem y g-4 pone 1.5rem.
+Lo que te dio Bootstrap sin esfuerzo: una distribución responsive ya probada, sin escribir @media y con los cuatro tramos pedidos de una sola vez.
+El control que perdiste: las columnas dejan de adaptarse al ancho disponible y quedan atadas a los puntos de corte de Bootstrap. Además dependes de nombres de clases ajenos y cargas toda la librería para usar solo la grilla.
+
+
+
+MINIRETO 4 SEMANA 3 ---------------------------------------------------------------------------------
+
+Definición de las reglas del kit de componentes
+
+Se estableció un sistema de diseño para mantener la consistencia visual entre todos los componentes de Rueda Nocturna.
+
+1. Colores: Se definió una paleta basada en tonos azules, grises y blancos. El azul oscuro se utiliza en encabezados y pie de página, el azul principal en botones y elementos interactivos, y los tonos claros como fondos. También se conservaron los colores verde y ámbar para representar estados de éxito y advertencia.
+
+2. Espaciado: Se estableció una escala uniforme de 4, 8, 16, 24, 32 y 48 píxeles, utilizando las clases correspondientes de Tailwind CSS para organizar rellenos, márgenes y separaciones entre elementos.
+
+3. Radios de borde: Se definieron cuatro niveles: `rounded-lg` para campos de formulario, `rounded-xl` para elementos pequeños, `rounded-2xl` para tarjetas y alertas, y `rounded-full` para botones.
+
+Aplicación: Estas reglas se aplicaron a los botones, tarjetas, alertas, formulario, encabezado y pie de página para conseguir una interfaz más organizada, consistente y fácil de mantener.
+
+MINIRETO 5 SEMANA 3 -------------------------------------------------------------------------------------------------------------------------------
+
+Para este punto voy a utilizar flex ya que es algo visual, en temas de maquetación se utilizara grid.
+
+MINIRETO 6 SEMANA 3 --------------------------------------------------------------------------------------------------------------------------------
+
+Revisión a 360 px
+
+Se revisó la landing en un ancho de 360 px para identificar elementos que se desbordaran, se superpusieran o perdieran legibilidad.
+
+Durante la revisión no se encontraron elementos rotos ni desbordamientos horizontales. La estructura se mantuvo funcional porque la landing fue desarrollada inicialmente con un enfoque Mobile First, utilizando clases de Tailwind CSS y Flexbox para adaptar la distribución de los elementos al espacio disponible.
+
+Los elementos que contienen texto pueden realizar saltos de línea cuando el ancho de pantalla lo requiere, evitando que el contenido se salga de la pantalla. Las tarjetas y demás componentes también se mantienen dentro del ancho disponible.
+
+Resultado: no fue necesario realizar correcciones específicas por problemas de visualización a 360 px.
+
+Ancho	Rutas	    Pasos	    Encabezado
+360 px	1 columna	1 columna	Apilado, sin navegación interna
+768 px	2 columnas	2 columnas	En fila, navegación visible
+1024 px	3 columnas	4 columnas	En fila, navegación visible
+1280 px	3 columnas	4 columnas	En fila, navegación visible
+
+Toda la lading se adapta al tamaño de la pagina.
+
+MINIRETO 8 SEMANA 3 ---------------------------------------------------------------------------------------------------------------------------------
+
+Patrones de clases repetidos:
+
+Elemento o patrón	                                                    Apariciones
+Tarjetas de rutas (article) con la misma estructura	                    3
+Tarjetas de pasos (li) con la misma estructura	                        4
+Elementos de metadatos de rutas (distancia, duración y dificultad)	    9
+Encabezados de las tarjetas de rutas (h3)	                            3
+Enlaces con el texto «Inscríbete»	                                    5
+
+Tamaño de Tailwind:
+PS C:\Users\Asus\rueda-libre> "{0:N2} KB" -f ((Get-Item .\src\output.min.css).Length / 1KB)
+15,58 KB
+
+Tamaño de CSS:
+PS C:\Users\Asus\rueda-libre> "{0:N2} KB" -f ((Get-Item .\css\styles.css).Length / 1KB)
+13,45 KB
+
+
+Comparativa: Bootstrap vs Tailwind CSS
+
+Durante el desarrollo de Rueda Libre tuve la oportunidad de conocer y repasar conceptos de Bootstrap y posteriormente trabajar de manera más profunda con Tailwind CSS. Aunque Bootstrap se abordó principalmente de forma introductoria y no se implementó ampliamente en el proyecto, este acercamiento permitió identificar algunas diferencias entre ambas herramientas y comprender sus principales características.
+
+1. Curva de aprendizaje
+
+Bootstrap permite construir interfaces rápidamente mediante componentes y clases predefinidas. Su aprendizaje inicial resulta sencillo porque ofrece estructuras listas para utilizar.
+
+Tailwind requiere familiarizarse con sus clases de utilidad y comprender cómo combinarlas. Al principio puede parecer más complejo, pero permite controlar cada detalle de los elementos.
+
+2. Personalización
+
+Bootstrap ofrece componentes con estilos establecidos que se pueden modificar mediante CSS. Sin embargo, cuando se necesita una apariencia muy específica, es posible tener que sobrescribir varios estilos.
+
+Tailwind facilita la personalización directamente desde el HTML mediante clases de utilidad. En Rueda Libre pude adaptar colores, tipografías, distribución, estados y modo oscuro utilizando la configuración de la marca.
+
+3. Tamaño final
+
+En la landing de Rueda Nocturna, el CSS minificado generado con Tailwind tuvo un tamaño de [15,58 KB].
+En la landing de Rueda Rueda Libre, el CSS puro tuvo un tamaño de [13,45 KB].
+
+En este proyecto no se realizó una implementación completa de Bootstrap ni se incorporó su JavaScript, por lo que no se cuenta con una medición propia de estos recursos dentro de Rueda Libre. La comparación se centra principalmente en el CSS generado por Tailwind frente al CSS desarrollado anteriormente de forma manual para el proyecto.
+
+El resultado permite observar cómo cambia el tamaño de los estilos al pasar de una implementación con CSS propio a una basada en Tailwind y su proceso de minificación.
+
+4. Casos de uso
+
+Bootstrap resulta conveniente cuando se necesita desarrollar rápidamente una interfaz utilizando componentes comunes y una estructura visual consistente.
+
+Tailwind es una buena alternativa cuando se busca construir una interfaz personalizada, controlar los estilos con precisión y mantener una configuración visual propia.
+
+Recomendación para Rueda Libre
+
+Para Rueda Libre recomiendo Tailwind CSS porque el proyecto necesita una identidad visual propia, con colores, tipografías, componentes y diseños adaptables a diferentes dispositivos.
+
+Además, su sistema de utilidades permite personalizar los elementos directamente en el marcado y reutilizar patrones mediante @apply cuando existen estilos repetidos, como ocurre con los botones de Rueda Nocturna.
+
+MINIRETO9 SEMANA3 ----------------------------------------------------------------------------
+
+Pruebas del formulario de inscripción – Rueda Nocturna
+
+Se realizaron pruebas de funcionamiento, validación y accesibilidad del formulario.
+
+1. Envío con campos vacíos
+
+Se intentó enviar el formulario sin ingresar información. El navegador impidió el envío y solicitó completar los campos obligatorios gracias al atributo `required`.
+
+2. Envío con datos inválidos
+
+Se probaron diferentes valores que no cumplían las condiciones establecidas:
+
+- Nombre: no permitió ingresar nombres con menos de 3 caracteres.
+- Correo electrónico:** exigió un formato válido que incluyera el símbolo `@`.
+- Celular: rechazó los números que no cumplían el patrón definido.
+- Demás campos: se verificaron las restricciones establecidas para las opciones y los valores permitidos.
+
+El navegador impidió el envío mientras existían datos inválidos.
+
+3. Envío con datos completos y válidos
+
+Se completaron todos los campos con información válida. El formulario permitió enviarlo y la página se recargó.
+
+Sin embargo, se identificó que actualmente no existe un servidor ni una base de datos conectados para almacenar las inscripciones. Por lo tanto, la prueba confirma que funciona la validación del formulario, pero no que la información quede registrada.
+
+4. Prueba de accesibilidad
+
+Se recorrieron los campos utilizando únicamente el teclado. Se comprobó que es posible navegar por los controles del formulario y completar sus campos sin utilizar el mouse.
+
+Conclusión
+
+El formulario cumple con las validaciones HTML solicitadas y permite la navegación mediante teclado. Queda pendiente una conexión con un servicio backend para recibir y almacenar las inscripciones.

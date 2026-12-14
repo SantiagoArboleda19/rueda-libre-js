@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <meta name="description" content="Pagina para hacer las reservas">
+    <title>Rueda Libre | Reservas</title>
+</head>
+
+<body>
+    <header class="menu">
+        <div>
+            <a href="../index.html">
+                <h1 id="h1">Rueda Libre</h1>
+            </a>
+        </div>
+        <div class="contenedor-lista-menu">
+            <nav>
+                <ul class="lista-menu">
+                    <li>
+                        <a href="../index.html">Inicio</a>
+                    </li>
+                    <li>
+                        <a href="tarifas.html">Tarifas y rutas</a>
+                    </li>
+                    <li>
+                        <a href="reservas.html" class="activo">Reservas</a>
+                    </li>
+                    <li>
+                        <a href="../nocturna/nocturna.html">Reuda Nocturna-Tailwind</a>
+                    </li>
+                    <li>
+                        <a href="../pruebas/catalogo-bootstrap.html">Catalogo Bootstrap</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="portada">
+            <div class="contenedor-portada">
+                <div>
+                    <figure>
+                        <img src="../img/portada.jpeg" alt="Imagen portada de una rueda libre">
+                    </figure>
+                </div>
+
+                <div class="descripcion-portada">
+                    <p>
+                        Reserva tu bicicleta en pocos pasos y prepárate para recorrer la ciudad a tu propio ritmo. ¡Nosotros ponemos las ruedas, tú la aventura!
+                    </p>
+                </div>
+            </div>
+            <h2>
+                Reserva YA!
+            </h2>
+        </section>
+
+        <section id="horarios" class="horarios">
+            <div class="escribenos-contenedor">
+                <a href="mailto:hola@ruedalibre.example">
+                    Escríbenos a nuestro correo    electronico
+                </a>
+            </div>
+            <h2>HORARIOS DE ATENCIÓN</h2>
+            <ul>
+                <li>Lunes 7:00 a.m. a 7:00 p.m.</li>
+                <li>Martes 7:00 a.m. a 7:00 p.m.</li>
+                <li>Miercoles 7:00 a.m. a 7:00 p.m.</li>
+                <li>Jueves 7:00 a.m. a 7:00 p.m.</li>
+                <li>Viernes 7:00 a.m. a 7:00 p.m.</li>
+                <li>Sábados 6:00 a. m. a 2:00 p. m.</li>
+                <li>Domingos 6:00 a. m. a 2:00 p. m.</li>
+                <li>Festivos 6:00 a. m. a 2:00 p. m.</li>
+            </ul>
+        </section>
+
+        <section id="formulario-seccion">
+            <form id="formulario" method="post">
+                <h2>INGRESA LOS DATOS PARA RESERVAR</h2>
+                <fieldset class="seccion-formulario">
+                    <legend>Tus datos</legend>
+                    <div class="seccion-tusdatos">
+                        <div class="subseccion-tusdatos">
+                            <div>
+                                <label for="name">Nombre Completo:</label>
+                                <input type="text" id="name" name="nombre_completo" minlength="3" required>
+                            </div>
+
+                            <div>
+                                <label for="identity">Identificación:</label>
+                                <input type="text" id="identity" name="identificacion" inputmode="numeric" pattern="[0-9]{6,10}"
+                                title="Minimo 6 digitos, maximo 6. Solo numeros, del 0 al 9" required>
+                            </div>
+                            
+                        </div>
+                        <div class="subseccion-tusdatos">
+                            <div>
+                                <label for="email">Correo Electronico:</label>
+                                <input type="email" id="email" name="correo_electronico" required>
+                            </div>
+                            
+                            <div>
+                                <label for="phone">Telefono:</label>
+                                <input type="tel" id="phone" name="telefono" inputmode="numeric" pattern="3[0-9]{9}" title="El numero debe iniciar por 3 y tener 10 digitos">
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="seccion-formulario">
+                    <legend>Tu reserva</legend>
+
+                    <label for="date-reservation">Fecha del alquiler:</label>
+                    <input type="date" id="date-reservation" name="fecha_alquiler" min="2026-11-01" max="2026-12-31"
+                        required>
+
+                    <label for="kind">Tipo de bicicleta:</label>
+                    <select name="tipo_bicicleta" id="kind">
+                        <option value="nocycle">Ninguna</option>
+                        <option value="urban">Urbana</option>
+                        <option value="mountain">Montaña</option>
+                        <option value="electrical">Electrica</option>
+                    </select>
+
+                    <fieldset class="seccion-formulario input-forma" id="planes-contenedor">
+                        <legend>Planes</legend>
+                        <div>
+                            <input type="radio" id="onehour" value="onehour" name="plan">
+                            <label for="onehour">1 hora</label>
+
+                            <input type="radio" id="mediumday" value="mediumday" name="plan">
+                            <label for="mediumday">Medio dia (4 horas)</label>
+
+                            <input type="radio" id="allday" value="allday" name="plan">
+                            <label for="allday">Dia completo</label>
+                        </div>
+                    </fieldset>
+
+                    <label for="quantity">Cantidad de bicicletas:</label>
+                    <input type="number" id="quantity" name="cantidad_bicicletas" min="1" max="6" required>
+
+                    <label for="route">Recorridos guiados:</label>
+                    <select name="recorrido_guiado" id="route">
+                        <option value="noroute">Ninguna</option>
+                        <option value="river">Río y parques</option>
+                        <option value="neighborhood">Sabores de barrio</option>
+                        <option value="palmas">Reto Las Palmas</option>
+                    </select>
+
+                    <label for="coments">¿Tienes algun comentario?</label>
+                    <textarea name="comentarios" id="coments" maxlength="300"></textarea>
+                </fieldset>
+
+                <fieldset class="seccion-formulario input-forma">
+                    <legend>Confirmación</legend>
+
+                    <label for="confirm">¿Aceptas las politicas de alquiler?</label>
+                    <input type="checkbox" id="confirm" name="acepta_politicas" value="si" required>
+                </fieldset>
+
+                <div id="contenedor-boton">
+                    <button type="submit" name="enviar" value="enviar">Enviar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <div class="whatsapp">
+        <a href="https://wa.me/573000000000" target="_blank">
+            <img src="../img/WhatsApp_icon-removebg-preview.png" alt="">
+        </a>
+    </div>
+
+    <footer>
+        <p>Rueda Libre</p>
+        <p>hola@ruedalibre.example</p>
+        <p>2026</p>
+    </footer>
+</body>
+
+</html>
