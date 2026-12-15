@@ -63,6 +63,39 @@ Conocí Bootstrap de forma introductoria y trabajé a fondo con Tailwind CSS. Au
 - **Responsive:** revisé la landing a 360, 768, 1024 y 1280 px. Gracias al enfoque mobile first no hubo desbordamientos a 360 px.
 - **Tailwind:** definí reglas del kit (colores, escala de espaciado y radios de borde) para mantener la consistencia entre componentes.
 
+## Bitácora – Rueda Libre version JavaScript
+
+## 2026-12-14 – Conexión de JavaScript y cotizador en consola
+
+**Rama:** `feature/rl-js-setup`
+
+### Qué se agregó
+
+- Nuevo archivo `js/main.js`, enlazado con `defer` en `index.html`, `paginas/tarifas.html` y `paginas/reservas.html`.
+- 9 tarifas declaradas como constantes (`const`), con nombres descriptivos (urbana, montaña y eléctrica × hora, medio día y día completo).
+- Cotización de ejemplo: 2 bicicletas eléctricas por medio día = $140.000, impresa con template literal.
+- Tabla de tarifas en consola con `console.table`.
+- Mensaje de carga: "Rueda Libre JS v0.1 cargado".
+
+### Captura de la funcionalidad
+
+![Consola con la tabla de tarifas y la cotización](img/screenshot/week-1/console-d1.png)
+
+### Evidencia: Network (status 200)
+
+Verificación en DevTools › Network de que `main.js` carga sin errores en las tres páginas.
+
+![Network: main.js con status 200 en index.html](img/screenshot/week-1/network-home-d1.png)
+![Network: main.js con status 200 en tarifas.html](img/screenshot/week-1/network-routes-d1.png)
+![Network: main.js con status 200 en reservas.html](img/screenshot/week-1/network-reservations-d1.png)
+
+### Cómo se probó
+
+1. Abrí cada una de las tres páginas con Live Server.
+2. En DevTools › Network verifiqué que `main.js` responde **200** en las tres.
+3. En DevTools › Console confirmé el mensaje de carga, la tabla de tarifas y la cotización de $140.000, sin errores.
+4. Verifiqué que las 9 tarifas coinciden con la tabla del cliente y que no se usa `var`.
+
 ## Autor
 
 Santiago Arboleda Vahos
