@@ -96,6 +96,40 @@ Verificación en DevTools › Network de que `main.js` carga sin errores en las 
 3. En DevTools › Console confirmé el mensaje de carga, la tabla de tarifas y la cotización de $140.000, sin errores.
 4. Verifiqué que las 9 tarifas coinciden con la tabla del cliente y que no se usa `var`.
 
+## Rueda Libre JS v0.2: cotizador con reglas del negocio
+
+**Fecha:** 28/12/2026
+**Rama:** `feature/rl-cotizador-condicionales`
+**Archivo modificado:** `js/main.js`
+
+### Qué se agregó
+
+- Menú con `do...while` que repite la cotización hasta escribir `salir`.
+- Selección por números de bicicleta, plan y día, validada con `switch`.
+- Validación de la cantidad con `Number.isNaN` y mínimo 1.
+- Tarifa con `switch` anidado (3 tipos × 3 planes).
+- Promociones: 2x1 en urbanas los martes y 20 % en eléctricas de lunes a jueves.
+- Recorrido guiado gratis si la persona cumple años.
+- Resumen con subtotal, descuento y total en `alert` y consola.
+- Opción de cancelar en las preguntas para volver al menú.
+
+### Cómo se probó
+
+Desde `paginas/tarifas.html`:
+
+| Prueba | Esperado | Obtenido |
+| --- | --- | --- |
+| Martes, 3 urbanas, 1 hora | Total $20.000 | Total $20.000 |
+| Miércoles, 1 eléctrica, día completo | Total $88.000 | Total $88.000 |
+| Cantidad `abc` | Aviso y repite | Aviso y repite |
+| Opción 9 en tipo de bicicleta | Aviso y repite | Aviso y repite |
+| Cancelar en el plan | Vuelve al menú | Vuelve al menú |
+| Escribir `SALIR` en el menú | Termina | Termina |
+
+### Captura
+
+![Resumen de una cotización](capturas/js/cotizador.png)
+
 ## Autor
 
 Santiago Arboleda Vahos
